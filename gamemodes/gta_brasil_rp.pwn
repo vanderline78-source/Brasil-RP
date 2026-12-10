@@ -22,7 +22,7 @@ public OnGameModeInit()
     SetWeather(10);
     UsePlayerPedAnims();
 
-    AddPlayerClass(男, SPAWN_X, SPAWN_Y, SPAWN_Z, SPAWN_A, 0, 0, 0, 0, 0, 0);
+    AddPlayerClass(0, SPAWN_X, SPAWN_Y, SPAWN_Z, SPAWN_A, 0, 0, 0, 0, 0, 0);
     print("[GTA Brasil RP] Modo de jogo iniciado.");
     return 1;
 }
