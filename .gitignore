@@ -1,0 +1,17 @@
+# Compiled Pawn output
+*.amx
+
+# Runtime logs and crash dumps
+/server_log.txt
+/logs/
+/crashinfo.txt
+/crashinfo_*.txt
+
+# Local server binaries and dependencies
+omp-server
+omp-server.exe
+/plugins/
+
+# Local secrets and environment files
+.env
+.env.*
