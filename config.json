@@ -1,8 +1,9 @@
 {
-  "announce": false,
-  "max_players": 30,
-  "website": "https://github.com/vanderline78-source/Brasil-RP",
+  "name": "GTA Brasil RP | San Fierro",
   "language": "Portuguese",
+  "website": "https://github.com/vanderline78-source/Brasil-RP",
+  "announce": true,
+  "max_players": 30,
   "network": {
     "port": 7777
   },
@@ -10,9 +11,11 @@
     "main_scripts": [
       "gta_brasil_rp 1"
     ],
-    "side_scripts": []
+    "side_scripts": [],
+    "legacy_plugins": []
   },
   "rcon": {
+    "allow_teleport": false,
     "enable": false,
     "password": ""
   },
