@@ -1,0 +1,26 @@
+{
+  "announce": false,
+  " max_players": 30,
+  "website": "https://github.com/vanderline78-source/Brasil-RP",
+  "language": "Portuguese",
+  "network": {
+    "port": 7777
+  },
+  "pawn": {
+    "main_scripts": [
+      "gta_brasil_rp 1"
+    ],
+    "side_scripts": []
+  },
+  "rcon": {
+    "enable": false,
+    "password": ""
+  },
+  "logging": {
+    "log_chat": true,
+    "log_queries": false,
+    "log_sqlite": false,
+    "log_players": true,
+    "log_files": true
+  }
+}
